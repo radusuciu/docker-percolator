@@ -80,7 +80,6 @@ RUN cp ${PERCOLATOR_BUILD_DIR}/*.deb ${RELEASE_DIR}
 RUN ln -s /usr/bin/python3 /usr/bin/python
 RUN make install
 RUN make test
-# only available in 3-06?
-# RUN make test-install
+RUN make test-install
 
 LABEL org.opencontainers.image.source=https://github.com/radusuciu/docker-percolator
