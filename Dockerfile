@@ -1,7 +1,7 @@
-FROM debian:bullseye-slim AS percolator-build
+FROM debian:bookworm-slim AS percolator-build
 ARG DEBIAN_FRONTEND=noninteractive
 ARG PERCOLATOR_GIT_URL=https://github.com/percolator/percolator.git
-ARG PERCOLATOR_VERSION=3-05
+ARG PERCOLATOR_VERSION=3-08
 ARG PERCOLATOR_BRANCH="branch-${PERCOLATOR_VERSION}"
 ARG SOURCE_DIR=/workspace/source
 ARG RELEASE_DIR=/workspace/release
@@ -83,4 +83,4 @@ RUN make test
 # only available in 3-06?
 # RUN make test-install
 
-LABEL org.opencontainers.image.source https://github.com/radusuciu/docker-percolator
+LABEL org.opencontainers.image.source=https://github.com/radusuciu/docker-percolator
