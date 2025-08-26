@@ -26,7 +26,7 @@ jobs:
             NUM_BUILD_CORES=4
             PERCOLATOR_VERSION=3-05
           tags: |
-            ghcr.io/${{ github.repository }}:3-05
-            ghcr.io/${{ github.repository }}:latest
+            ghcr.io/${{ github.repository }}:3-08
+            ghcr.io/${{ github.repository }}:bookworm-latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
